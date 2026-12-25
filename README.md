@@ -1,20 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ResumeIQ – AI Resume Analyzer
 
-# Run and deploy your AI Studio app
+**Smart Resume Analysis. Better Career Opportunities.**
 
-This contains everything you need to run your app locally.
+ResumeIQ is an AI-powered resume analyzer that helps students and job seekers evaluate their resumes, identify skill gaps, and improve their chances of getting internships and job opportunities.
 
-View your app in AI Studio: https://ai.studio/apps/5abdb21e-5b20-43aa-99d8-819041dbf995
+Built using React, Node.js, Express, and Google Gemini AI.
 
-## Run Locally
+## 🚀 Features
 
-**Prerequisites:**  Node.js
+- **Resume Upload:** Upload resumes in PDF and DOCX formats.
+- **AI Resume Scoring:** Get an overall resume score out of 100.
+- **Skill Analysis:** Extract and categorize technical and soft skills.
+- **AI Suggestions:** Receive personalized recommendations to improve your resume.
+- **Job Description Matching:** Compare your resume with job requirements.
+- **Missing Skills Detection:** Identify skills required for your target role.
+- **Improvement Report:** Get detailed feedback about your resume.
+- **PDF Report:** Download your resume analysis report.
+- **Dashboard:** View resume scores and recent analysis results.
 
+## 🛠️ Tech Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend |
+| JavaScript / TypeScript | Application development |
+| Tailwind CSS | Styling |
+| Node.js | Backend runtime |
+| Express.js | Backend framework |
+| Google Gemini AI | AI-powered resume analysis |
+| PDF / DOCX Parsing | Resume text extraction |
+| Recharts | Data visualization |
+| Lucide React | Icons |
+
+## 📂 Project Structure
+
+```text
+resumeiq-ai-resume-analyzer/
+│
+├── src/
+│
